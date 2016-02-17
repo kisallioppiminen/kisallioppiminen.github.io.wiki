@@ -1,4 +1,4 @@
-# Tehtävän teko, jossa sisältö piilotettu ja avautuu painamalla nuolta
+# Tehtävän teko, jossa sisältö piilotettu, mutta avautuu painamalla nuolta
 Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia
 
     <div class="tehtavat">
@@ -15,8 +15,61 @@ Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia
 
                 <div id="[uniikki-tehtävä-id]" class="collapse">
 
-                    <p>[Tehtävän otsikko]</p>
+                    <p>[Tehtävän sisältö]</p>
 
                 </div>
             </div>
         </div>
+
+# Tehtäväsetin teko, jossa tehtävät avautuvat pilotettu, mutta avautuvat painamalla nuolta
+Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi, että tehtäväsetin sisällä tehtävien sisätlö ei ole piilotettu (ks. yllä).
+
+    <div class="tehtavat">
+        <div class="panel">
+            <header>
+                <h1>
+                    <a data-toggle="collapse" class="collapsed" href="#[uniikki-tehtäväsetti-id]">
+                        TEHTÄVÄSETTI [tai mahdollinen muu otsikko]
+                    </a>
+                </h1>
+            </header>
+            <div id="[uniikki-tehtäväsetti-id]" class="collapse">
+                <!-- Tästä alkaa piilotus -->
+
+                <div class="tehtava" id="[uniikki-tehtävä-id]-ex">
+                    <header>
+                        <h1>
+                            	<a href="#[uniikki-tehtävä-id]">
+                                [Tehtävän 1 otsikko]
+                                </a>
+                        </h1>
+                    </header>
+
+                    <div id="[uniikki-tehtävä-id]">
+                        <p> [Tehtävän 1 sisältö] </p>
+
+                    </div>
+                </div>
+
+                     <div class="tehtava" id="[uniikki-tehtävä-id]-ex">
+                    <header>
+                        <h1>
+                            	<a href="#[uniikki-tehtävä-id]">
+                                [Tehtävän 2 otsikko]
+                                </a>
+                        </h1>
+                    </header>
+
+                    <div id="[uniikki-tehtävä-id]">
+                        <p> [Tehtävän 2 sisältö] </p>
+
+                    </div>
+                </div>
+                       [LISÄÄ TEHTÄVIÄ YLLÄOLEVAAN TAPAAN]
+             </diV>
+
+             
+            <!-- Tähän loppui piilotus -->
+
+        </div>
+    </div>
