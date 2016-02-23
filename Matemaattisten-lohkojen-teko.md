@@ -21,8 +21,8 @@ Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi
             </div>
         </div>
 
-# Tehtäväsetin teko, jossa tehtävät avautuvat pilotettu, mutta avautuvat painamalla nuolta
-Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi, että tehtäväsetin sisällä tehtävien sisätlö ei ole piilotettu (ks. yllä), ja että `[uniikki-tehtäväsetti-id]`:ssä ei saa käyttää välimerkkejä.
+# Tehtäväsetin teko, jossa tehtävät pilotettu, mutta avautuvat painamalla nuolta
+Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi, että tehtäväsetin sisällä tehtävien sisältö ei ole piilotettu (ks. yllä), ja että `[uniikki-tehtäväsetti-id]`:ssä ei saa käyttää välimerkkejä.
 
     <div class="tehtavat">
         <div class="panel">
