@@ -76,6 +76,7 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
 
 #Määritelmän teko
 Määritelmän lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
+
     <div class="definition">
       <h3>MÄÄRITELMÄ</h3>
       <p>[Sisältö]</p>
@@ -83,6 +84,7 @@ Määritelmän lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
 
 #Teoreeman teko
 Teoreeman lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
+  
     <div class="theorem">
       <h3>TEOREEMA</h3>
       <p>[Sisältö]</p>
