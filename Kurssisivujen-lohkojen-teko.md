@@ -92,3 +92,10 @@ Teoreeman lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
          Todistus: [sisältö]
       </div>
     </div>
+
+#Tavoitelaatikon teko
+Tavoitelaatikon lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
+  
+    <div class="objective">
+      [sisältö]
+    </div>
