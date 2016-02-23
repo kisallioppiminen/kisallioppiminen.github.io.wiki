@@ -73,3 +73,20 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
 
         </div>
     </div>
+
+#Määritelmän teko
+Määritelmän lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
+    <div class="definition">
+      <h3>MÄÄRITELMÄ</h3>
+      <p>[Sisältö]</p>
+    </div>
+
+#Teoreeman teko
+Teoreeman lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
+    <div class="theorem">
+      <h3>TEOREEMA</h3>
+      <p>[Sisältö]</p>
+      <div class="proof">
+         Todistus: [sisältö]
+      </div>
+    </div>
