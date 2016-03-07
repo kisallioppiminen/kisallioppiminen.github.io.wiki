@@ -1,4 +1,13 @@
-# Tehtävän teko, jossa sisältö piilotettu, mutta avautuu painamalla nuolta
+## Tehtävien a,b,c -kohdat
+Tehtäviin saa a,b,c kohdat niin, että kohdat ovat ympäröity suluilla numeroituna listana, ol class="a", seuraavasti
+
+    <ol class="a">
+      <li>[Tehtävä a]</li>
+      <li>[Tehtävä b]</li>
+      <li>[Tehtävä c]</li>
+    </ol>
+
+## Tehtävän teko, jossa sisältö piilotettu, mutta avautuu painamalla nuolta
 Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi, että `[uniikki-tehtävä-id]`:ssä ei saa käyttää välimerkkejä.
 
     <div class="tehtavat">
@@ -21,7 +30,7 @@ Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi
             </div>
         </div>
 
-# Tehtäväsetin teko, jossa tehtävät pilotettu, mutta avautuvat painamalla nuolta
+## Tehtäväsetin teko, jossa tehtävät pilotettu, mutta avautuvat painamalla nuolta
 Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi, että tehtäväsetin sisällä tehtävien sisältö ei ole piilotettu (ks. yllä), ja että `[uniikki-tehtäväsetti-id]`:ssä ei saa käyttää välimerkkejä.
 
     <div class="tehtavat">
@@ -74,7 +83,7 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
         </div>
     </div>
 
-#Määritelmän teko
+## Määritelmän teko
 Määritelmän lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
 
     <div class="definition">
@@ -82,7 +91,7 @@ Määritelmän lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
       <p>[Sisältö]</p>
     </div>
 
-#Teoreeman teko
+## Teoreeman teko
 Teoreeman lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
   
     <div class="theorem">
@@ -93,7 +102,7 @@ Teoreeman lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
       </div>
     </div>
 
-#Tavoitelaatikon teko
+## Tavoitelaatikon teko
 Tavoitelaatikon lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
   
     <div class="objective">
