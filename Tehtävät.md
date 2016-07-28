@@ -1,3 +1,5 @@
+Ohjeita kurssisivujen tehtävien tekoon.
+
 ## Tehtävien a,b,c -kohdat
 Tehtäviin saa a,b,c kohdat niin, että kohdat ovat ympäröity suluilla numeroituna listana, ol class="a", seuraavasti
 
@@ -7,7 +9,7 @@ Tehtäviin saa a,b,c kohdat niin, että kohdat ovat ympäröity suluilla numeroi
       <li>[Tehtävä c]</li>
     </ol>
 
-## Tehtävän teko, jossa sisältö piilotettu, mutta avautuu painamalla nuolta
+## Tehtävä, jossa sisältö piilotettu, mutta avautuu painamalla nuolta
 Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi, että `[uniikki-tehtävä-id]`:ssä ei saa käyttää välimerkkejä.
 
     <div class="tehtavat">
@@ -30,7 +32,41 @@ Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi
             </div>
         </div>
 
-## Tehtäväsetin teko, jossa tehtävät pilotettu, mutta avautuvat painamalla nuolta
+## Tehtävä vastauksella, jossa sisältö piilotettu, mutta avautuu painamalla nuolta
+Kuten yllä, mutta vastaus-lohkot lisätty. Huomioi, että `[uniikki-tehtävä-id]`:ssä ja `[uniikki-vastaus-id]`:ssä ei saa käyttää välimerkkejä.
+
+    <div class="tehtavat">
+
+            <div class="tehtava" id="[uniikki-tehtävä-id]-ex">
+
+                <header>
+                    <h1>
+                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-tehtävä-id]">
+                            [Tehtävän otsikko]
+                        </a>
+                    </h1>
+                </header>
+
+                <div id="[uniikki-tehtävä-id]" class="collapse">
+
+                    <p>[Tehtävän sisältö]</p>
+
+                    <h2>
+                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-vastaus-id]">
+                            Vastaus
+                        </a>
+                    </h2>
+
+                    <div id="[uniikki-vastaus-id]" class="collapse">
+
+                         <p>[Vastauksen sisältö]</p>
+
+                     </div>
+                </div>
+            </div>
+        </div>
+
+## Tehtäväsetti, jossa tehtävät vastauksella pilotettu, mutta avautuvat painamalla nuolta
 Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi, että tehtäväsetin sisällä tehtävien sisältö ei ole piilotettu (ks. yllä), ja että `[uniikki-tehtäväsetti-id]`:ssä ei saa käyttää välimerkkejä.
 
     <div class="tehtavat">
@@ -56,6 +92,17 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
 
                     <div id="[uniikki-tehtävä-id]">
                         <p> [Tehtävän 1 sisältö] </p>
+                    <h2>
+                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-vastaus-id]">
+                            Vastaus
+                        </a>
+                    </h2>
+
+                    <div id="[uniikki-vastaus-id]" class="collapse">
+
+                         <p>[Vastauksen sisältö]</p>
+
+                     </div>
 
                     </div>
                 </div>
@@ -71,6 +118,17 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
 
                     <div id="[uniikki-tehtävä-id]">
                         <p> [Tehtävän 2 sisältö] </p>
+                    <h2>
+                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-vastaus-id]">
+                            Vastaus
+                        </a>
+                    </h2>
+
+                    <div id="[uniikki-vastaus-id]" class="collapse">
+
+                         <p>[Vastauksen sisältö]</p>
+
+                     </div>
 
                     </div>
                 </div>
@@ -81,30 +139,4 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
             <!-- Tähän loppui piilotus -->
 
         </div>
-    </div>
-
-## Määritelmän teko
-Määritelmän lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
-
-    <div class="definition">
-      <h3>MÄÄRITELMÄ</h3>
-      <p>[Sisältö]</p>
-    </div>
-
-## Teoreeman teko
-Teoreeman lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
-  
-    <div class="theorem">
-      <h3>TEOREEMA</h3>
-      <p>[Sisältö]</p>
-      <div class="proof">
-         Todistus: [sisältö]
-      </div>
-    </div>
-
-## Tavoitelaatikon teko
-Tavoitelaatikon lisäys onnistuu käyttämällä seuraavanlaista html-koodia.
-  
-    <div class="objective">
-      [sisältö]
     </div>
