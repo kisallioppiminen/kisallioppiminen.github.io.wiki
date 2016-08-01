@@ -18,7 +18,7 @@ Tehtävän lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huomioi
 
                 <header>
                     <h1>
-                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-tehtävä-id]">
+                        <a data-toggle="collapse" class="collapsed" data-target="#[uniikki-tehtävä-id]">
                             [Tehtävän otsikko]
                         </a>
                     </h1>
@@ -41,7 +41,7 @@ Kuten yllä, mutta vastaus-lohkot lisätty. Huomioi, että `[uniikki-tehtävä-i
 
                 <header>
                     <h1>
-                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-tehtävä-id]">
+                        <a data-toggle="collapse" class="collapsed" data-target="#[uniikki-tehtävä-id]">
                             [Tehtävän otsikko]
                         </a>
                     </h1>
@@ -52,7 +52,7 @@ Kuten yllä, mutta vastaus-lohkot lisätty. Huomioi, että `[uniikki-tehtävä-i
                     <p>[Tehtävän sisältö]</p>
 
                     <h2>
-                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-vastaus-id]">
+                        <a data-toggle="collapse" class="collapsed" data-target="#[uniikki-vastaus-id]">
                             Vastaus
                         </a>
                     </h2>
@@ -73,7 +73,7 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
         <div class="panel">
             <header>
                 <h1>
-                    <a data-toggle="collapse" class="collapsed" href="#[uniikki-tehtäväsetti-id]">
+                    <a data-toggle="collapse" class="collapsed" data-target="#[uniikki-tehtäväsetti-id]">
                         TEHTÄVÄSETTI [tai mahdollinen muu otsikko]
                     </a>
                 </h1>
@@ -93,7 +93,7 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
                     <div id="[uniikki-tehtävä-id]">
                         <p> [Tehtävän 1 sisältö] </p>
                     <h2>
-                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-vastaus-id]">
+                        <a data-toggle="collapse" class="collapsed" data-target="#[uniikki-vastaus-id]">
                             Vastaus
                         </a>
                     </h2>
@@ -119,7 +119,7 @@ Tehtäväsetin lisäys onnistuu käyttämällä seuraavanlaista html-koodia. Huo
                     <div id="[uniikki-tehtävä-id]">
                         <p> [Tehtävän 2 sisältö] </p>
                     <h2>
-                        <a data-toggle="collapse" class="collapsed" href="#[uniikki-vastaus-id]">
+                        <a data-toggle="collapse" class="collapsed" data-target="#[uniikki-vastaus-id]">
                             Vastaus
                         </a>
                     </h2>
